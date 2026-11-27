@@ -1,3 +1,5 @@
+<p align="center"><img src="bergr-logo.png" width="400" alt="BERGR Mascot"></p>
+
 # 🍔 The BERGR Initiative
 
 ### Less demons. More burgers.
